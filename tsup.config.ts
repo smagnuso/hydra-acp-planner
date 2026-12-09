@@ -3,7 +3,7 @@ import { defineConfig } from "tsup";
 export default defineConfig({
   entry: ["src/**/*.ts"],
   format: ["esm"],
-  target: "node20",
+  target: "node22",
   clean: true,
   bundle: false,
   splitting: false,
